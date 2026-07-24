@@ -53,7 +53,7 @@ supabase functions deploy submit-qualified-lead --project-ref ilmikvolhlefejyaxh
 Secrets necessarios:
 
 ```bash
-supabase secrets set META_PIXEL_ID="SEU_PIXEL_ID" --project-ref ilmikvolhlefejyaxhru
+supabase secrets set META_PIXEL_ID="1972802536840318" --project-ref ilmikvolhlefejyaxhru
 supabase secrets set META_ACCESS_TOKEN="SEU_TOKEN_DA_CONVERSIONS_API" --project-ref ilmikvolhlefejyaxhru
 ```
 
