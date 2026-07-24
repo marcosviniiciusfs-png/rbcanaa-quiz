@@ -42,7 +42,7 @@ function appendIfPresent(params: URLSearchParams, key: string, value: unknown) {
   params.set(key, String(value));
 }
 
-const DEFAULT_LEADS_WEBHOOK_URL = "https://webhook.simulead.com.br/webhook/7f7cb08b-6b82-4f56-9756-b6be8dd7b8d5";
+const DEFAULT_LEADS_WEBHOOK_URL = "https://webhook.simulead.com.br/webhook/3b1ec94f-7c62-4d72-a1b8-c4ce9ad73b92";
 
 async function sendLeadWebhook(payload: LeadPayload, whatsappDigits: string, metaEventId: string) {
   const webhookUrl = Deno.env.get("LEADS_WEBHOOK_URL") || DEFAULT_LEADS_WEBHOOK_URL;
@@ -61,6 +61,8 @@ async function sendLeadWebhook(payload: LeadPayload, whatsappDigits: string, met
   appendIfPresent(params, "has_down_payment", payload.has_down_payment);
   appendIfPresent(params, "down_payment_value", payload.down_payment_value);
   appendIfPresent(params, "down_payment_range", answers.valorEntradaFaixa);
+  appendIfPresent(params, "valor_entrada", payload.down_payment_value);
+  appendIfPresent(params, "faixa_entrada", answers.valorEntradaFaixa);
   appendIfPresent(params, "monthly_payment_value", payload.monthly_payment_value);
   appendIfPresent(params, "purchase_timeline", payload.purchase_timeline);
   appendIfPresent(params, "source_url", payload.source_url);
