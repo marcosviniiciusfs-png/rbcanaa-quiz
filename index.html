@@ -15,15 +15,15 @@
   <style>
     :root {
       --cor-primaria: #0f172a;
-      --cor-secundaria: #0f766e;
-      --cor-destaque: #2563eb;
-      --cor-acao: #11845b;
+      --cor-secundaria: #3300fd;
+      --cor-destaque: #3300fd;
+      --cor-acao: #3300fd;
       --cor-fundo: #f3f7fa;
       --cor-card: #ffffff;
       --cor-texto: #0f172a;
       --cor-suave: #64748b;
       --cor-borda: #dce5ee;
-      --cor-soft: #e6f6f3;
+      --cor-soft: #eeebff;
       --sombra-card: 0 20px 44px rgba(15, 23, 42, 0.10);
       --raio: 8px;
     }
@@ -38,8 +38,8 @@
       font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       color: var(--cor-texto);
       background:
-        radial-gradient(circle at 20% 0%, rgba(37, 99, 235, 0.08), transparent 32%),
-        radial-gradient(circle at 88% 14%, rgba(15, 118, 110, 0.10), transparent 34%),
+        radial-gradient(circle at 20% 0%, rgba(51, 0, 253, 0.08), transparent 32%),
+        radial-gradient(circle at 88% 14%, rgba(51, 0, 253, 0.10), transparent 34%),
         var(--cor-fundo);
       display: block;
       padding: 0;
@@ -100,7 +100,7 @@
       height: 10px;
       border-radius: 50%;
       background: var(--cor-acao);
-      box-shadow: 0 0 0 0 rgba(17, 132, 91, 0.34);
+      box-shadow: 0 0 0 0 rgba(51, 0, 253, 0.34);
       animation: livePulse 1.6s ease-out infinite;
       flex: 0 0 auto;
     }
@@ -110,9 +110,9 @@
     }
 
     @keyframes livePulse {
-      0% { box-shadow: 0 0 0 0 rgba(17, 132, 91, 0.34); }
-      70% { box-shadow: 0 0 0 10px rgba(17, 132, 91, 0); }
-      100% { box-shadow: 0 0 0 0 rgba(17, 132, 91, 0); }
+      0% { box-shadow: 0 0 0 0 rgba(51, 0, 253, 0.34); }
+      70% { box-shadow: 0 0 0 10px rgba(51, 0, 253, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(51, 0, 253, 0); }
     }
 
     .progress-wrap {
@@ -145,7 +145,7 @@
       background: #dde7f0;
       border-radius: 999px;
       overflow: hidden;
-      box-shadow: inset 0 0 0 1px rgba(18, 60, 58, 0.06);
+      box-shadow: inset 0 0 0 1px rgba(51, 0, 253, 0.06);
     }
 
     .progress-bar {
@@ -204,7 +204,7 @@
       gap: 8px;
       padding: 8px 12px;
       border-radius: 5px;
-      background: rgba(31, 138, 112, 0.12);
+      background: rgba(51, 0, 253, 0.12);
       color: var(--cor-primaria);
       font-size: 0.72rem;
       font-weight: 800;
@@ -229,6 +229,12 @@
       font-size: clamp(1.75rem, 7vw, 2.2rem);
       max-width: 460px;
       font-weight: 900;
+    }
+
+    #resultTitle {
+      max-width: 500px;
+      font-size: clamp(1.65rem, 5vw, 2.2rem);
+      line-height: 1.1;
     }
 
     .subtitle,
@@ -296,7 +302,7 @@
 
     .text-input:focus {
       border-color: var(--cor-secundaria);
-      box-shadow: 0 0 0 5px rgba(31, 138, 112, 0.12);
+      box-shadow: 0 0 0 5px rgba(51, 0, 253, 0.12);
       transform: translateY(-1px);
     }
 
@@ -319,13 +325,13 @@
       color: #ffffff;
       background: var(--cor-secundaria);
       font-weight: 900;
-      box-shadow: 0 14px 26px rgba(15, 118, 110, 0.18);
+      box-shadow: 0 14px 26px rgba(51, 0, 253, 0.18);
       transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
     }
 
     .btn:hover {
       transform: translateY(-2px) scale(1.01);
-      box-shadow: 0 18px 34px rgba(15, 118, 110, 0.22);
+      box-shadow: 0 18px 34px rgba(51, 0, 253, 0.22);
       filter: saturate(1.05);
     }
 
@@ -371,6 +377,10 @@
       gap: 12px;
     }
 
+    .entry-options {
+      grid-template-columns: 1fr;
+    }
+
     .option-list {
       display: grid;
       gap: 10px;
@@ -407,7 +417,7 @@
       aspect-ratio: auto;
       object-fit: cover;
       display: block;
-      background: #eaf7f0;
+      background: #eeebff;
     }
 
     .interest-body {
@@ -697,11 +707,17 @@
     }
 
     .queue-position strong {
-      background: linear-gradient(90deg, #68d391 0%, #1f8a70 48%, #123c3a 100%);
+      background: linear-gradient(90deg, #8f75ff 0%, #5b2cff 48%, #3300fd 100%);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
       font-weight: 900;
+    }
+
+    .queue-position {
+      width: 100%;
+      margin-inline: auto;
+      text-align: center;
     }
 
     .analysis-panel {
@@ -722,7 +738,7 @@
       border: 1px solid var(--cor-borda);
       border-radius: var(--raio);
       background: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(241, 250, 246, 0.92));
-      box-shadow: 0 18px 42px rgba(18, 60, 58, 0.08);
+      box-shadow: 0 18px 42px rgba(51, 0, 253, 0.08);
     }
 
     .bar-chart {
@@ -782,7 +798,7 @@
     .analysis-dots span {
       height: 8px;
       border-radius: 8px;
-      background: linear-gradient(90deg, rgba(31, 138, 112, 0.18), rgba(31, 138, 112, 0.88));
+      background: linear-gradient(90deg, rgba(51, 0, 253, 0.18), rgba(51, 0, 253, 0.88));
       transform-origin: left;
       animation: scan-dot 1.2s ease-in-out infinite;
     }
@@ -928,7 +944,7 @@
       width: var(--w);
       height: 100%;
       border-radius: inherit;
-      background: linear-gradient(90deg, var(--cor-secundaria), #7b9cf4);
+      background: linear-gradient(90deg, var(--cor-secundaria), var(--cor-destaque));
       animation: analysis-bar-scan 1.15s ease-in-out infinite alternate;
     }
 
@@ -986,13 +1002,13 @@
     }
 
     .analysis-step.is-done {
-      border-color: #cfe9dc;
-      background: #fbfffd;
+      border-color: #d8d0ff;
+      background: #fdfcff;
       transform: translateY(-1px);
     }
 
     .analysis-step.is-done .analysis-step-icon {
-      background: #e7f8ef;
+      background: #eeebff;
       color: var(--cor-secundaria);
     }
 
@@ -1042,7 +1058,7 @@
       margin: 0;
       padding: 16px;
       border-radius: var(--raio);
-      background: #f1faf6;
+      background: #f7f5ff;
       border: 1px solid var(--cor-borda);
       color: var(--cor-primaria);
       font-weight: 700;
@@ -1076,7 +1092,7 @@
 
     .social-proof {
       position: fixed;
-      right: max(16px, calc((100vw - 500px) / 2 + 16px));
+      right: 16px;
       bottom: max(26px, env(safe-area-inset-bottom));
       z-index: 20;
       width: min(270px, calc(100vw - 32px));
@@ -1088,12 +1104,27 @@
       border: 1px solid rgba(216, 231, 223, 0.9);
       border-radius: var(--raio);
       background: rgba(255, 255, 255, 0.94);
-      box-shadow: 0 18px 44px rgba(18, 60, 58, 0.16);
+      box-shadow: 0 18px 44px rgba(51, 0, 253, 0.16);
       color: var(--cor-primaria);
       opacity: 0;
       pointer-events: none;
       transform: translateY(10px);
       transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+
+    @media (min-width: 1024px) {
+      .social-proof {
+        top: 24px;
+        right: 24px;
+        bottom: auto;
+        width: 240px;
+      }
+    }
+
+    @media (min-width: 1280px) {
+      .social-proof {
+        width: 280px;
+      }
     }
 
     .social-proof.show {
@@ -1107,7 +1138,7 @@
       display: grid;
       place-items: center;
       border-radius: var(--raio);
-      background: rgba(31, 138, 112, 0.12);
+      background: rgba(51, 0, 253, 0.12);
       position: relative;
       overflow: hidden;
     }
@@ -1330,9 +1361,42 @@
       }
 
       .social-proof {
+        position: fixed;
+        display: grid;
+        top: 64px;
         right: 10px;
-        bottom: 14px;
-        width: calc(100vw - 20px);
+        bottom: auto;
+        width: min(220px, 100%);
+        padding: 8px 10px;
+        gap: 8px;
+        transform: translateY(-6px);
+      }
+
+      .social-proof-icon {
+        width: 30px;
+        height: 30px;
+      }
+
+      .social-proof-icon::before {
+        top: 6px;
+        left: 10px;
+        width: 10px;
+        height: 10px;
+      }
+
+      .social-proof-icon::after {
+        left: 7px;
+        right: 7px;
+        bottom: 6px;
+        height: 8px;
+      }
+
+      .social-proof strong {
+        font-size: 0.76rem;
+      }
+
+      .social-proof span {
+        font-size: 0.68rem;
       }
     }
 
@@ -1369,13 +1433,20 @@
       </div>
       <section class="progress-wrap" aria-label="Progresso do quiz">
         <div class="progress-meta">
-          <span id="progressText">Pergunta 1 de 7</span>
+          <span id="progressText">Pergunta 1 de 4</span>
           <span id="progressPercent">0%</span>
         </div>
         <div class="progress-track">
           <div class="progress-bar" id="progressBar"></div>
         </div>
       </section>
+      <aside class="social-proof" id="socialProof" aria-live="polite">
+        <div class="social-proof-icon" aria-hidden="true"></div>
+        <div>
+          <strong id="socialProofTitle">Nova simulação iniciada</strong>
+          <span id="socialProofText">Alguém acabou de buscar crédito.</span>
+        </div>
+      </aside>
     </header>
 
     <section class="quiz-card" aria-live="polite">
@@ -1385,28 +1456,28 @@
         <p class="helper">Escolha o bem que mais combina com seu plano.</p>
         <div class="option-grid">
           <button class="option-card interest-card" type="button" data-choice="interesse" data-value="Imóvel">
-            <img class="interest-photo" alt="Imóvel residencial" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=80" />
+            <img class="interest-photo" alt="Casa residencial moderna" src="assets/interesses/imovel.jpg" />
             <span class="interest-body">
               <span class="option-title">Imóvel</span>
               <span class="option-sub">Casa, apartamento, terreno ou construção.</span>
             </span>
           </button>
           <button class="option-card interest-card" type="button" data-choice="interesse" data-value="Carro">
-            <img class="interest-photo" alt="Carro" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80" />
+            <img class="interest-photo" alt="Carro moderno" src="assets/interesses/carro.jpg" />
             <span class="interest-body">
               <span class="option-title">Carro</span>
               <span class="option-sub">Novo, seminovo ou troca planejada.</span>
             </span>
           </button>
           <button class="option-card interest-card" type="button" data-choice="interesse" data-value="Caminhão">
-            <img class="interest-photo" alt="Caminhão" src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=900&q=80" />
+            <img class="interest-photo" alt="Caminhão de carga moderno" src="assets/interesses/caminhao.jpg" />
             <span class="interest-body">
               <span class="option-title">Caminhão</span>
               <span class="option-sub">Para trabalho, frota ou expansão.</span>
             </span>
           </button>
           <button class="option-card interest-card" type="button" data-choice="interesse" data-value="Maquinário">
-            <img class="interest-photo" alt="Retroescavadeira em obra" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Backhoe_loader_kaduna.jpg/960px-Backhoe_loader_kaduna.jpg" />
+            <img class="interest-photo" alt="Retroescavadeira amarela" src="assets/interesses/maquinario.jpg" />
             <span class="interest-body">
               <span class="option-title">Maquinário</span>
               <span class="option-sub">Equipamentos para produzir mais.</span>
@@ -1438,11 +1509,12 @@
 
       <div class="screen" data-screen="3">
         <span class="kicker">💰 Entrada</span>
-        <h2 id="entradaTitle">Você já tem algum valor para dar de entrada?</h2>
-        <p class="helper">Isso ajuda o especialista a sugerir um caminho mais compatível.</p>
-        <div class="option-grid">
-          <button class="choice-btn" type="button" data-choice="temEntrada" data-value="Sim"><span class="choice-icon">✅</span> Sim</button>
-          <button class="choice-btn" type="button" data-choice="temEntrada" data-value="Não"><span class="choice-icon x-icon">X</span> Ainda não</button>
+        <h2 id="entradaTitle">Quanto você tem disponível para dar de entrada?</h2>
+        <p class="helper">Escolha a faixa que mais se aproxima do valor disponível.</p>
+        <div class="option-grid entry-options">
+          <button class="choice-btn" type="button" data-choice="valorEntradaFaixa" data-value="Até R$ 10 mil" data-amount="10000"><span class="choice-icon">💵</span> Até R$ 10 mil</button>
+          <button class="choice-btn" type="button" data-choice="valorEntradaFaixa" data-value="De R$ 20 mil a R$ 30 mil" data-amount="25000"><span class="choice-icon">💰</span> De R$ 20 mil a R$ 30 mil</button>
+          <button class="choice-btn" type="button" data-choice="valorEntradaFaixa" data-value="Acima de R$ 30 mil" data-amount="30001"><span class="choice-icon">📈</span> Acima de R$ 30 mil</button>
         </div>
         <div class="toast" id="entradaToast"></div>
       </div>
@@ -1482,66 +1554,6 @@
           </button>
         </div>
         <div class="toast" id="creditoToast"></div>
-      </div>
-
-      <div class="screen" data-screen="5">
-        <span class="kicker">📈 Potencial</span>
-        <h2 id="valorEntradaTitle">Quanto você tem disponível para dar de entrada?</h2>
-        <div class="range-box">
-          <div class="range-value">
-            <strong id="entradaValorLabel">R$ 50.000</strong>
-            <small>De R$ 5 mil a R$ 500 mil</small>
-          </div>
-          <input id="valorEntrada" type="range" min="5000" max="500000" step="5000" value="50000" />
-        </div>
-        <div class="actions">
-          <button class="btn" type="button" data-next-range="valorEntrada">Continuar 💪</button>
-          <button class="btn secondary" type="button" data-back>Voltar</button>
-        </div>
-      </div>
-
-      <div class="screen" data-screen="6">
-        <span class="kicker">📅 Planejamento</span>
-        <h2 id="parcelaTitle">Quanto você pretende pagar de parcela por mês?</h2>
-        <div class="range-box">
-          <div class="range-value">
-            <strong id="parcelaValorLabel">R$ 1.500</strong>
-            <small>De R$ 300 a R$ 15.000</small>
-          </div>
-          <input id="valorParcela" type="range" min="300" max="15000" step="100" value="1500" />
-        </div>
-        <div class="actions">
-          <button class="btn" type="button" data-next-range="valorParcela">Continuar ⚡</button>
-          <button class="btn secondary" type="button" data-back>Voltar</button>
-        </div>
-      </div>
-
-      <div class="screen" data-screen="7">
-        <span class="kicker">🗓️ Momento</span>
-        <h2 id="prazoTitle">Em quanto tempo você pretende adquirir esse bem?</h2>
-        <div class="option-grid">
-          <button class="option-card" type="button" data-choice="prazo" data-value="Imediato (até 30 dias)">
-            <span class="option-icon">⚡</span>
-            <span class="option-title">Imediato</span>
-            <span class="option-sub">Até 30 dias.</span>
-          </button>
-          <button class="option-card" type="button" data-choice="prazo" data-value="Em até 3 meses">
-            <span class="option-icon">📆</span>
-            <span class="option-title">Em até 3 meses</span>
-            <span class="option-sub">Já estou me organizando.</span>
-          </button>
-          <button class="option-card" type="button" data-choice="prazo" data-value="Em até 6 meses">
-            <span class="option-icon">🗓️</span>
-            <span class="option-title">Em até 6 meses</span>
-            <span class="option-sub">Quero simular com calma.</span>
-          </button>
-          <button class="option-card" type="button" data-choice="prazo" data-value="Mais de 6 meses">
-            <span class="option-icon">🔭</span>
-            <span class="option-title">Mais de 6 meses</span>
-            <span class="option-sub">Estou planejando o futuro.</span>
-          </button>
-        </div>
-        <div class="toast" id="prazoToast"></div>
       </div>
 
       <div class="screen" data-screen="8">
@@ -1597,17 +1609,17 @@
           <div class="final-badge">🏆</div>
           <span class="kicker">🎉 Resultado</span>
         </div>
-        <h2 id="resultTitle">Parabéns! Você está pré-qualificado(a) para simular o crédito.</h2>
-        <p class="result-copy" id="resultCopy">Suas respostas já montaram um resumo para o especialista te atender com mais velocidade.</p>
+        <h1 id="resultTitle">Parabéns! Você foi aprovado para uma reunião com um especialista em crédito.</h1>
+        <p class="result-copy" id="resultCopy">Seu perfil foi aprovado e receberá atendimento prioritário.</p>
         <div class="queue-box">
           <div class="queue-stat">
-            <strong>233</strong>
-            <span>clientes em espera para atendimento</span>
+            <strong>3</strong>
+            <span>de 244 pessoas na fila prioritária</span>
           </div>
         </div>
-        <p class="status-note queue-position">Com base no seu perfil, você está na <strong>posição 23</strong> da fila.</p>
+        <p class="status-note queue-position">Seu perfil recebeu <strong>prioridade no atendimento</strong>.</p>
         <div class="lead-summary" id="leadSummary"></div>
-        <button class="btn full" type="button" data-submit>Fura fila</button>
+        <button class="btn full" type="button" data-submit>Falar com especialista</button>
         <p class="privacy">Ao continuar, você será direcionado ao WhatsApp com suas respostas já organizadas.</p>
       </div>
 
@@ -1625,13 +1637,6 @@
       </div>
     </section>
 
-    <aside class="social-proof" id="socialProof" aria-live="polite">
-      <div class="social-proof-icon" aria-hidden="true"></div>
-      <div>
-        <strong id="socialProofTitle">Nova simulação iniciada</strong>
-        <span id="socialProofText">Alguém acabou de buscar crédito.</span>
-      </div>
-    </aside>
   </main>
 
   <script src="./config.js"></script>
@@ -1641,9 +1646,10 @@
     const SUPABASE_ANON_KEY = window.QUIZ_CONFIG?.SUPABASE_ANON_KEY || "";
     const SUPABASE_FUNCTION_URL = `${SUPABASE_URL}/functions/v1/submit-qualified-lead`;
     const META_PIXEL_ID = "561285766391551";
-    const STORAGE_KEY = "quiz-hurtz-lead-progress";
-    const SOCIAL_PROOF_INTERVALS = [5000, 15000, 10000];
-    const SOCIAL_PROOF_VISIBLE_MS = 10000;
+    const LEGACY_STORAGE_KEY = "quiz-hurtz-lead-progress";
+    const SOCIAL_PROOF_FIRST_DELAY_MS = 5000;
+    const SOCIAL_PROOF_REPEAT_MS = 7000;
+    const SOCIAL_PROOF_VISIBLE_MS = 5000;
     const SOCIAL_PROOF_MESSAGES = [
       { nome: "Mariana", local: "Parauapebas", interesse: "Imóvel" },
       { nome: "Carlos", local: "Parauapebas", interesse: "Carro" },
@@ -1653,17 +1659,15 @@
       { nome: "André", local: "Parauapebas", interesse: "Carro" }
     ];
 
-    const totalQuestions = 7;
+    const totalQuestions = 4;
     const state = {
       screen: 1,
       nome: "",
       interesse: "",
-      temEntrada: "",
+      valorEntradaFaixa: "",
+      valorEntrada: 0,
       valorCredito: 0,
       valorCreditoLabel: "",
-      valorEntrada: 50000,
-      valorParcela: 1500,
-      prazo: "",
       telefone: "",
       leadSaved: false,
       leadSaveError: "",
@@ -1676,19 +1680,15 @@
     const progressPercent = document.getElementById("progressPercent");
     const progressBar = document.getElementById("progressBar");
     const activeSimulations = document.getElementById("activeSimulations");
+    const liveProof = document.querySelector(".live-proof");
     const nomeInput = document.getElementById("nome");
     const telefoneInput = document.getElementById("telefone");
-    const valorEntradaInput = document.getElementById("valorEntrada");
-    const valorParcelaInput = document.getElementById("valorParcela");
-    const entradaValorLabel = document.getElementById("entradaValorLabel");
-    const parcelaValorLabel = document.getElementById("parcelaValorLabel");
     const socialProof = document.getElementById("socialProof");
     const socialProofTitle = document.getElementById("socialProofTitle");
     const socialProofText = document.getElementById("socialProofText");
     const analysisPercentNumber = document.getElementById("analysisPercentNumber");
     const analysisRingProgress = document.getElementById("analysisRingProgress");
     let socialProofIndex = 0;
-    let socialProofIntervalIndex = 0;
     let socialProofTimer;
     let liveCounterTimer;
     let activeSimulationCount = 10;
@@ -1710,58 +1710,10 @@
       return state.nome.trim().split(" ")[0] || "você";
     }
 
-    function saveState() {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-    }
-
-    function resetQuiz() {
-      Object.assign(state, {
-        screen: 1,
-        nome: "",
-        interesse: "",
-        temEntrada: "",
-        valorCredito: 0,
-        valorCreditoLabel: "",
-        valorEntrada: 50000,
-        valorParcela: 1500,
-        prazo: "",
-        telefone: "",
-        leadSaved: false,
-        leadSaveError: "",
-        leadEventId: ""
-      });
-
-      nomeInput.value = "";
-      telefoneInput.value = "";
-      valorEntradaInput.value = 50000;
-      valorParcelaInput.value = 1500;
-      document.querySelectorAll(".error").forEach((error) => {
-        error.textContent = "";
-      });
-      localStorage.removeItem(STORAGE_KEY);
-      showScreen(1);
-    }
-
-    function loadState() {
-      const saved = localStorage.getItem(STORAGE_KEY);
-      if (!saved) return;
-
-      try {
-        Object.assign(state, JSON.parse(saved));
-        if (state.screen < 1) state.screen = 1;
-        nomeInput.value = state.nome || "";
-        telefoneInput.value = state.telefone || "";
-        valorEntradaInput.value = state.valorEntrada || 50000;
-        valorParcelaInput.value = state.valorParcela || 1500;
-      } catch (error) {
-        localStorage.removeItem(STORAGE_KEY);
-      }
-    }
-
     function currentQuestionNumber(screenIndex) {
       if (screenIndex <= 1) return 1;
-      if (screenIndex >= 8) return totalQuestions;
-      return Math.min(screenIndex, totalQuestions);
+      const questionByScreen = { 1: 1, 2: 2, 3: 3, 4: 4 };
+      return questionByScreen[screenIndex] || totalQuestions;
     }
 
     function updateProgress() {
@@ -1784,19 +1736,11 @@
       document.getElementById("interestTitle").textContent = state.nome.trim()
         ? `Show, ${nome}! Para qual bem você está buscando crédito?`
         : "Para qual bem você está buscando crédito?";
-      document.getElementById("entradaTitle").textContent = `${nome}, você já tem algum valor para dar de entrada?`;
+      document.getElementById("entradaTitle").textContent = `${nome}, quanto você tem disponível para dar de entrada?`;
       document.getElementById("valorCreditoTitle").textContent = `${nome}, qual valor de crédito você pretende adquirir?`;
-      document.getElementById("valorEntradaTitle").textContent = `Boa, ${nome}! Quanto você tem disponível para entrada?`;
-      document.getElementById("parcelaTitle").textContent = `Agora me conta, ${nome}: quanto pretende pagar por mês?`;
-      document.getElementById("prazoTitle").textContent = `Última etapa, ${nome}: em quanto tempo quer adquirir esse bem?`;
-      document.getElementById("resultTitle").textContent = `Parabéns, ${nome}! Você está pré-qualificado(a) para simular o crédito para ${state.interesse || "seu bem"}`;
-      document.getElementById("resultCopy").textContent = "Suas respostas já montaram um resumo para o especialista te atender com mais velocidade.";
+      document.getElementById("resultTitle").textContent = `Parabéns, ${nome}! Você foi aprovado para uma reunião com um especialista em crédito.`;
+      document.getElementById("resultCopy").textContent = `Seu perfil para ${state.interesse || "crédito"} foi aprovado e receberá atendimento prioritário.`;
       document.getElementById("rejectedTitle").textContent = `Obrigado, ${nome}.`;
-    }
-
-    function updateRangeLabels() {
-      entradaValorLabel.textContent = formatCurrency(state.valorEntrada);
-      parcelaValorLabel.textContent = formatCurrency(state.valorParcela);
     }
 
     function updateSelectedCards() {
@@ -1807,31 +1751,18 @@
     }
 
     function updateSummary() {
-      const entrada = state.temEntrada === "Sim"
-        ? `${state.temEntrada} - ${formatCurrency(state.valorEntrada)}`
-        : "Ainda não possui entrada";
-      const parcela = state.temEntrada === "Sim"
-        ? formatCurrency(state.valorParcela)
-        : "Não informado";
-      const prazo = state.temEntrada === "Sim"
-        ? state.prazo || "-"
-        : "Não informado";
-
       document.getElementById("leadSummary").innerHTML = `
         <div>Interesse <span>${state.interesse || "-"}</span></div>
         <div>Crédito desejado <span>${state.valorCreditoLabel || "-"}</span></div>
-        <div>Entrada <span>${entrada}</span></div>
-        <div>Parcela ideal <span>${parcela}</span></div>
-        <div>Prazo <span>${prazo}</span></div>
+        <div>Entrada disponível <span>${state.valorEntradaFaixa || "-"}</span></div>
       `;
     }
 
     function updateResultUrl(index) {
       if (!window.history?.replaceState) return;
       const url = new URL(window.location.href);
-      const targetPath = index === 9 ? "/resultado" : "/";
-      if (url.pathname === targetPath) return;
-      url.pathname = targetPath;
+      url.pathname = "/";
+      url.hash = index === 9 ? "resultado" : "";
       window.history.replaceState({ screen: index }, "", url.toString());
     }
 
@@ -1845,7 +1776,6 @@
       });
       updateProgress();
       updatePersonalizedCopy();
-      updateRangeLabels();
       updateSelectedCards();
       updateSummary();
       if (index === 8) {
@@ -1856,7 +1786,6 @@
         startConfetti();
         saveQualifiedLead();
       }
-      saveState();
     }
 
     function showToast(id, message) {
@@ -1959,17 +1888,11 @@
         return;
       }
 
-      if (key === "temEntrada") {
-        const next = value === "Sim" ? 4 : 10;
-        if (value === "Não") {
-          state.valorCredito = 0;
-          state.valorCreditoLabel = "";
-          state.valorEntrada = 0;
-          state.prazo = "";
-          state.valorParcela = 0;
-        }
-        showToast("entradaToast", value === "Sim" ? "Perfeito! Vamos calibrar a simulação ✨" : "Obrigado. Vamos finalizar sua análise.");
-        window.setTimeout(() => showScreen(next), 220);
+      if (key === "valorEntradaFaixa") {
+        const selectedButton = document.querySelector(`[data-choice="valorEntradaFaixa"][data-value="${value}"]`);
+        state.valorEntrada = Number(selectedButton?.dataset.amount || 0);
+        showToast("entradaToast", "Perfeito! Vamos calibrar a simulação ✨");
+        window.setTimeout(() => showScreen(4), 220);
         return;
       }
 
@@ -1977,21 +1900,16 @@
         const selectedButton = document.querySelector(`[data-choice="valorCredito"][data-value="${value}"]`);
         state.valorCredito = Number(value);
         state.valorCreditoLabel = selectedButton?.dataset.label || formatCurrency(value);
-        showToast("creditoToast", "Perfeito! Agora vamos entender sua entrada.");
-        window.setTimeout(() => showScreen(5), 220);
-        return;
-      }
-
-      if (key === "prazo") {
-        showToast("prazoToast", "Analisando perfil 📊");
+        showToast("creditoToast", "Perfeito! Analisando seu perfil 📊");
         window.setTimeout(() => showScreen(8), 220);
+        return;
       }
     }
 
     function goBack() {
       if (state.screen <= 1) return;
       if (state.screen === 8 || state.screen === 9) {
-        showScreen(7);
+        showScreen(4);
         return;
       }
       if (state.screen === 10) {
@@ -2002,19 +1920,8 @@
     }
 
     function buildWhatsappMessage() {
-      const entrada = state.temEntrada === "Sim"
-        ? `${state.temEntrada}, ${formatCurrency(state.valorEntrada)}`
-        : "Não possui entrada no momento";
-      const credito = state.temEntrada === "Sim"
-        ? state.valorCreditoLabel || formatCurrency(state.valorCredito)
-        : "Não informado";
-      const parcela = state.temEntrada === "Sim"
-        ? formatCurrency(state.valorParcela)
-        : "Não informado";
-      const prazo = state.temEntrada === "Sim"
-        ? state.prazo
-        : "Não informado";
-
+      const entrada = state.valorEntradaFaixa || "Não informado";
+      const credito = state.valorCreditoLabel || formatCurrency(state.valorCredito);
       return [
         "Olá! Acabei de responder o quiz de qualificação e quero falar com um especialista.",
         "",
@@ -2022,9 +1929,7 @@
         `WhatsApp informado: ${state.telefone}`,
         `Interesse: ${state.interesse}`,
         `Valor de crédito desejado: ${credito}`,
-        `Tem entrada: ${entrada}`,
-        `Parcela desejada: ${parcela}`,
-        `Prazo para adquirir: ${prazo}`,
+        `Entrada disponível: ${entrada}`,
         "",
         "Pode me chamar para uma simulação?"
       ].join("\n");
@@ -2104,7 +2009,6 @@
         interest: payload.interest,
         has_down_payment: payload.has_down_payment,
         down_payment_value: payload.down_payment_value,
-        monthly_payment_value: payload.monthly_payment_value,
         purchase_timeline: payload.purchase_timeline,
         requested_credit_value: payload.raw_answers?.valorCredito,
         requested_credit_range: payload.raw_answers?.valorCreditoLabel
@@ -2122,10 +2026,9 @@
         whatsapp: state.telefone,
         whatsapp_digits: onlyDigits(state.telefone),
         interest: state.interesse,
-        has_down_payment: state.temEntrada,
-        down_payment_value: state.temEntrada === "Sim" ? Number(state.valorEntrada) : 0,
-        monthly_payment_value: state.temEntrada === "Sim" ? Number(state.valorParcela) : null,
-        purchase_timeline: state.temEntrada === "Sim" ? state.prazo : "",
+        has_down_payment: "Sim",
+        down_payment_value: state.valorEntrada,
+        purchase_timeline: "",
         source_url: window.location.href,
         landing_domain: window.location.hostname,
         user_agent: navigator.userAgent,
@@ -2135,12 +2038,10 @@
           nome: state.nome,
           telefone: state.telefone,
           interesse: state.interesse,
-          temEntrada: state.temEntrada,
+          valorEntradaFaixa: state.valorEntradaFaixa,
+          valorEntrada: state.valorEntrada,
           valorCredito: state.valorCredito,
           valorCreditoLabel: state.valorCreditoLabel,
-          valorEntrada: state.valorEntrada,
-          valorParcela: state.valorParcela,
-          prazo: state.prazo,
           dataHoraLocal: new Date().toISOString()
         }
       };
@@ -2164,11 +2065,10 @@
     }
 
     async function saveQualifiedLead() {
-      if (state.leadSaved || state.temEntrada !== "Sim") return;
+      if (state.leadSaved) return;
 
       if (!isSupabaseConfigured()) {
         state.leadSaveError = "Supabase anon key ausente";
-        saveState();
         console.warn("Configure SUPABASE_ANON_KEY para salvar leads no Supabase.");
         return;
       }
@@ -2179,10 +2079,8 @@
         trackMetaLead(payload);
         state.leadSaved = true;
         state.leadSaveError = "";
-        saveState();
       } catch (error) {
         state.leadSaveError = String(error?.message || error);
-        saveState();
         console.error("Erro ao salvar lead qualificado:", error);
       }
     }
@@ -2192,7 +2090,6 @@
 
       const message = encodeURIComponent(buildWhatsappMessage());
       const url = `https://wa.me/${WHATSAPP_NUMERO}?text=${message}`;
-      saveState();
       window.location.href = url;
     }
 
@@ -2209,7 +2106,7 @@
       const confetti = document.getElementById("confetti");
       if (confetti.dataset.ready) return;
 
-      const colors = ["#f7c948", "#1f8a70", "#ff7a59", "#123c3a", "#68d391"];
+      const colors = ["#f7c948", "#3300fd", "#ff7a59", "#5b2cff", "#8f75ff"];
       const pieces = Array.from({ length: 26 }, (_, index) => {
         const piece = document.createElement("span");
         piece.style.left = `${Math.random() * 100}%`;
@@ -2227,6 +2124,12 @@
       const item = SOCIAL_PROOF_MESSAGES[socialProofIndex % SOCIAL_PROOF_MESSAGES.length];
       socialProofTitle.textContent = `${item.nome} acabou de solicitar uma simulação`;
       socialProofText.textContent = `${item.local} • Crédito para ${item.interesse}`;
+      if (window.matchMedia("(max-width: 620px)").matches && liveProof) {
+        const counterBottom = liveProof.getBoundingClientRect().bottom;
+        socialProof.style.top = `${Math.ceil(counterBottom + 8)}px`;
+      } else {
+        socialProof.style.removeProperty("top");
+      }
       socialProof.classList.add("show");
       playSubtleNotice();
 
@@ -2235,16 +2138,12 @@
       }, SOCIAL_PROOF_VISIBLE_MS);
 
       socialProofIndex += 1;
-      socialProofIntervalIndex = (socialProofIntervalIndex + 1) % SOCIAL_PROOF_INTERVALS.length;
-      socialProofTimer = window.setTimeout(
-        showSocialProof,
-        SOCIAL_PROOF_VISIBLE_MS + SOCIAL_PROOF_INTERVALS[socialProofIntervalIndex]
-      );
+      socialProofTimer = window.setTimeout(showSocialProof, SOCIAL_PROOF_REPEAT_MS);
     }
 
     function startSocialProof() {
       window.clearTimeout(socialProofTimer);
-      socialProofTimer = window.setTimeout(showSocialProof, SOCIAL_PROOF_INTERVALS[0]);
+      socialProofTimer = window.setTimeout(showSocialProof, SOCIAL_PROOF_FIRST_DELAY_MS);
     }
 
     function startLiveCounter() {
@@ -2321,41 +2220,18 @@
       });
     });
 
-    document.querySelectorAll("[data-next-range]").forEach((button) => {
-      button.addEventListener("click", () => {
-        const next = button.dataset.nextRange === "valorEntrada"
-            ? 6
-            : 7;
-        showScreen(next);
-      });
-    });
-
     document.querySelector("[data-submit]").addEventListener("click", submitToWhatsapp);
 
     nomeInput.addEventListener("input", () => {
       state.nome = nomeInput.value;
       document.getElementById("nomeError").textContent = "";
       updatePersonalizedCopy();
-      saveState();
     });
 
     telefoneInput.addEventListener("input", () => {
       telefoneInput.value = maskPhone(telefoneInput.value);
       state.telefone = telefoneInput.value;
       document.getElementById("telefoneError").textContent = "";
-      saveState();
-    });
-
-    valorEntradaInput.addEventListener("input", () => {
-      state.valorEntrada = Number(valorEntradaInput.value);
-      updateRangeLabels();
-      saveState();
-    });
-
-    valorParcelaInput.addEventListener("input", () => {
-      state.valorParcela = Number(valorParcelaInput.value);
-      updateRangeLabels();
-      saveState();
     });
 
     document.addEventListener("keydown", (event) => {
@@ -2385,9 +2261,9 @@
       }
     */
 
-    loadState();
+    localStorage.removeItem(LEGACY_STORAGE_KEY);
     installMetaPixel();
-    showScreen(state.screen || 1);
+    showScreen(1);
     startLiveCounter();
     startSocialProof();
   </script>
