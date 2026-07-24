@@ -3,7 +3,7 @@
 Projeto alvo:
 
 ```text
-https://pugqefbsrknxhpeafsjq.supabase.co
+https://ilmikvolhlefejyaxhru.supabase.co
 ```
 
 ## 1. Criar tabela de leads
@@ -32,8 +32,8 @@ A tabela criada sera `public.quiz_leads`, com colunas separadas para:
 Configurar variavel e secret no GitHub:
 
 ```bash
-gh variable set SUPABASE_URL --body "https://pugqefbsrknxhpeafsjq.supabase.co" --repo marcosviniiciusfs-png/quiz-hurtzcompany
-gh secret set SUPABASE_ANON_KEY --repo marcosviniiciusfs-png/quiz-hurtzcompany
+gh variable set SUPABASE_URL --body "https://ilmikvolhlefejyaxhru.supabase.co" --repo marcosviniiciusfs-png/rbcanaa-quiz
+gh secret set SUPABASE_ANON_KEY --repo marcosviniiciusfs-png/rbcanaa-quiz
 ```
 
 Use a chave `anon public` em Project Settings > API.
@@ -47,14 +47,14 @@ O webhook padrao de leads e `https://webhook.simulead.com.br/webhook/7f7cb08b-6b
 Deploy da function:
 
 ```bash
-supabase functions deploy submit-qualified-lead --project-ref pugqefbsrknxhpeafsjq
+supabase functions deploy submit-qualified-lead --project-ref ilmikvolhlefejyaxhru
 ```
 
 Secrets necessarios:
 
 ```bash
-supabase secrets set META_PIXEL_ID="SEU_PIXEL_ID" --project-ref pugqefbsrknxhpeafsjq
-supabase secrets set META_ACCESS_TOKEN="SEU_TOKEN_DA_CONVERSIONS_API" --project-ref pugqefbsrknxhpeafsjq
+supabase secrets set META_PIXEL_ID="SEU_PIXEL_ID" --project-ref ilmikvolhlefejyaxhru
+supabase secrets set META_ACCESS_TOKEN="SEU_TOKEN_DA_CONVERSIONS_API" --project-ref ilmikvolhlefejyaxhru
 ```
 
 Sem esses secrets, o lead ainda pode ser salvo no banco, mas a conversao da Meta nao sera enviada.
